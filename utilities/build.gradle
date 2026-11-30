@@ -3,6 +3,6 @@ plugins {
 }
 
 dependencies {
-  implementation 'codes.domix:fun:0.2.0'
+  implementation 'codes.domix:fun:0.3.0'
   api project(':list')
 }
